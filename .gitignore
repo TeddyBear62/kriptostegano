@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+kunci_fernet.key
+gaji_terenkripsi.bin
+gaji_dekripsi.csv
+laporan_stego.png
+laporan_stego_kompres.jpg

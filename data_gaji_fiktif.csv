@@ -1,0 +1,6 @@
+id_karyawan,nama_karyawan,divisi,jabatan,gaji_pokok_idr,tunjangan_idr,total_gaji_idr
+EMP-001,Rina Kusuma,Keuangan,Analis Anggaran,7500000,1200000,8700000
+EMP-002,Bima Pratama,Teknologi Informasi,Backend Engineer,9200000,1800000,11000000
+EMP-003,Sari Wulandari,SDM,HR Generalist,6800000,950000,7750000
+EMP-004,Dimas Saputra,Operasional,Koordinator Logistik,7100000,1100000,8200000
+EMP-005,Nadia Rahmawati,Pemasaran,Digital Marketing Lead,8500000,1500000,10000000
